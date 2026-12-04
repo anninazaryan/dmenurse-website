@@ -1,6 +1,6 @@
 # dmenurse.com
 
-Website for **DME Nurse**, nurse observers for defense medical exams (DMEs) in personal injury cases.
+Website for **DME Nurse**, nurse observers who attend defense medical exams (DMEs, also called IMEs) with the plaintiff in personal injury cases.
 
 Plain HTML and CSS, no build step and no dependencies. Any static host can serve this folder as-is.
 
@@ -68,7 +68,7 @@ The copy avoids any claim that couldn't be verified: no years of experience, cer
 
 - [ ] **About you.** Name, RN license, certifications, and DME experience. Attorneys hire a person, so a short bio and photo help.
 - [ ] **Service area.** Currently "Los Angeles area, throughout Southern California." Adjust to the counties you cover.
-- [ ] **Services offered.** Confirm audio recording, the defense-report comparison add-on, and testimony availability. Remove anything you don't offer.
+- [ ] **Services offered.** Confirm audio recording, meeting the client before the exam, and testimony availability. Remove anything you don't offer.
 - [ ] **Turnaround.** Add how fast reports are delivered, if you want to commit to that.
 - [ ] **Legal summary.** Have an attorney you work with read the "The law, briefly" section (CCP §§ 2032.510 and 2032.530).
 - [ ] **Google Business Profile.** Create one so the business shows up in Maps and local search.
