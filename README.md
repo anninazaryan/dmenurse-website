@@ -24,7 +24,9 @@ Then open http://localhost:8000.
 
 ## Contact details
 
-The phone number `(818) 930-3931` and email `anni@dmenurse.com` appear in `index.html`, `request.html`, and `404.html`. The form's destination address is set in the `data-to` attribute in `request.html`. Search and replace across all files to change them.
+The phone number `(818) 930-3931` and email `scheduling@dmenurse.com` appear in `index.html` and `request.html`. The form's destination address is set in the `data-to` attribute in `request.html`. Search and replace across all files to change them.
+
+`scheduling@dmenurse.com` is an alias of the `anni@dmenurse.com` mailbox (see below). Mail sent to it bounces until the alias exists.
 
 ## Put the site live
 
@@ -45,9 +47,14 @@ GitHub Pages on a free account needs a **public** repo. A paid account works wit
 
 Import this repo, leave the build command empty, and set the publish directory to `/`. Then add `dmenurse.com` as a custom domain and create the DNS records the host gives you in GoDaddy.
 
-## Email: anni@dmenurse.com on Google Workspace
+## Email: Google Workspace
 
-The site already lists this address. **Mail to it bounces until Workspace is set up.**
+One paid mailbox, `anni@dmenurse.com`, with two free aliases that deliver to the same inbox:
+
+- `scheduling@dmenurse.com`: the address on both websites, for attorneys scheduling exams
+- `ani@dmenurse.com`: catches the common misspelling of anni
+
+**Mail to these addresses bounces until Workspace is set up.**
 
 1. Sign up at https://workspace.google.com with domain `dmenurse.com` and username `anni`. This needs a payment method.
 2. Google asks you to verify the domain. In GoDaddy DNS, add the `TXT` record Google shows you (`google-site-verification=…`) with Name `@`.
@@ -60,7 +67,8 @@ The site already lists this address. **Mail to it bounces until Workspace is set
    | TXT | `google._domainkey` | DKIM key from **Admin console → Apps → Google Workspace → Gmail → Authenticate email** | |
    | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:anni@dmenurse.com` | |
 
-4. Optional: in **Admin console → Account → Domains → Manage domains**, add `advancedlegalnursing.com` as an alias domain. `anni@advancedlegalnursing.com` then lands in the same inbox, so the Advanced Legal Nursing site can use its own address.
+4. Add the aliases: **Admin console → Directory → Users → anni → User information → Alternate email addresses (email aliases)**. Add `scheduling` and `ani`, then save. They can take up to 24 hours to start receiving mail.
+5. Test: from another account, send an email to each of `anni@`, `scheduling@`, and `ani@dmenurse.com`, and confirm all three arrive.
 
 ## Before launch: details only you can confirm
 
