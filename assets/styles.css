@@ -103,6 +103,9 @@ p { margin: 0 0 1em; }
 .brand-name { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
 .brand-name span { color: var(--rec); }
 .brand svg { width: 30px; height: 30px; }
+.brand-logo { height: 46px; width: auto; }
+.site-footer .brand-logo { height: 56px; }
+@media (max-width: 480px) { .brand-logo { height: 38px; } }
 
 .nav { display: flex; align-items: center; gap: 1.6rem; }
 .nav a { text-decoration: none; font-weight: 500; font-size: .97rem; }
